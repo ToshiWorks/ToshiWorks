@@ -1,7 +1,7 @@
 <div align="center">
 Hey, I'm Toshita Upadhyay 👋
 Full-Stack Web Developer · B.Sc. Computer Science 2026 · Mumbai
-![Portfolio](https://img.shields.io/badge/🚀_Live_Project-bitbash--frontend.vercel.app-0D2645?style=for-the-badge)
+![Live Project](https://img.shields.io/badge/🚀_Live_Project-bitbash--frontend.vercel.app-0D2645?style=for-the-badge)
 ![Email](https://img.shields.io/badge/Gmail-toshitaupadhyay062005-D14836?style=for-the-badge&logo=gmail&logoColor=white)
 </div>
 ---
@@ -51,11 +51,11 @@ Project	What it does	Stack	Link
 </div>
 ---
 🌱 Currently
-📚 Finished my B.Sc. CS (2026)
-🔨 Building more projects & improving my GitHub
-🤝 Open to Junior Developer / Internship Opportunities / Python Developer / ReactJS Developer/ JAVA Developer in Mumbai or remote
+📚 Finishing my B.Sc. CS (2026)
+🔨 Building more projects & levelling up my GitHub
+🤝 Open to Junior Developer / Full-Stack / React / Python roles in Mumbai or remote
 ---
 <div align="center">
-"Ship it. Learn from it. Build better."
+> *"Ship it. Learn from it. Build better."*
 ![Visitor Count](https://komarev.com/ghpvc/?username=ToshiWorks&color=0D2645&style=flat-square)
 </div>
